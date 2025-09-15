@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "busqueda", "busqueda\busqueda.csproj", "{BBCCFDA9-0ED5-0261-18C1-16E108610FC1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BBCCFDA9-0ED5-0261-18C1-16E108610FC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BBCCFDA9-0ED5-0261-18C1-16E108610FC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BBCCFDA9-0ED5-0261-18C1-16E108610FC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BBCCFDA9-0ED5-0261-18C1-16E108610FC1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {17EA088D-E12D-47FE-A62D-E7A7DA9A2041}
+	EndGlobalSection
+EndGlobal
